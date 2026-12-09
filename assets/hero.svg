@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="420" viewBox="0 0 1440 420">
+<rect width="1440" height="420" rx="18" fill="#f3f6f3"/>
+<path d="M0 0h18v420H0z" fill="#205c56"/>
+<path d="M990 0h450v420H990z" fill="#e1ebe5"/>
+<g fill="none" stroke="#205c56" stroke-width="5" stroke-linecap="round"><path d="M62 64q14-17 28 0t28 0"/><path d="M62 78q14-17 28 0t28 0"/><path d="M62 92q14-17 28 0t28 0"/></g>
+<g font-family="Arial, Helvetica, sans-serif"><text x="140" y="84" font-size="21" font-weight="700" letter-spacing="3" fill="#205c56">MEDICAL ENGLISH / DFASM1</text>
+<text x="61" y="158" font-size="50" font-weight="700" fill="#15323e">Dermatology Interactive Lab</text>
+<text x="62" y="215" font-size="28" fill="#205c56">From skin biology to clinical evidence.</text>
+<text x="62" y="269" font-size="23" fill="#47616a">Read the evidence. Question the claim.</text>
+<path d="M63 296h837" stroke="#b8cbc2"/>
+<text x="62" y="336" font-size="18" font-weight="700" fill="#205c56">ANATOMY · MECHANISMS · GENOMICS · CRITICAL APPRAISAL</text>
+<text x="62" y="374" font-size="16" fill="#47616a">MediTrainerPro ecosystem · Independent development preview</text></g>
+<g stroke="#53766d" stroke-width="1.6" stroke-linejoin="round"><path d="M1035 145l165-82 194 74-163 83z" fill="#eac9af"/><path d="M1035 145v39l196 76v-40z" fill="#d5aa92"/><path d="M1231 220l163-83v39l-163 84z" fill="#b88773"/><path d="M1035 202l196 76 163-83v53l-163 83-196-76z" fill="#c88f79"/><path d="M1231 278v53" fill="none"/><path d="M1035 271l196 76 163-83v28l-163 83-196-76z" fill="#d8bd79"/><path d="M1231 347v28" fill="none"/></g>
+<g stroke="#205c56" stroke-opacity=".5" stroke-width="1.5" fill="#b78a70"><path d="M1056 137l48-25 46 18-48 24z"/><path d="M1110 109l48-24 47 17-49 25z"/><path d="M1165 82l36-18 50 19-38 18z"/><path d="M1115 160l47-24 47 18-47 24z"/><path d="M1221 105l42-22 49 19-43 21z"/><path d="M1175 184l49-25 48 19-49 25z"/><path d="M1280 126l41-21 51 20-42 21z"/></g>
+<g fill="#4a8ba6" stroke="#205c56"><circle cx="1195" cy="142" r="8"/><circle cx="1186" cy="105" r="6"/><circle cx="1176" cy="72" r="4"/></g>
+<text x="1216" y="398" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#47616a">Original conceptual illustration · not to scale</text></svg>
