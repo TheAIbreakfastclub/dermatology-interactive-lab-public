@@ -8,6 +8,10 @@ An experimental English-language learning environment for medical education, lin
 
 [Open the RC4 demonstration](https://theaibreakfastclub.github.io/dermatology-interactive-lab-public/)
 
+[Explore Inside the Skin — Cinematic Experience](https://theaibreakfastclub.github.io/dermatology-interactive-lab-public/cinematic.html) · [Source](cinematic.html)
+
+Standalone conceptual introduction to the skin barrier, cellular signalling, gene regulation and clinical evidence. The original guided course is unchanged.
+
 > Development preview, not approved for student deployment. Scientific and pedagogical review is pending. Not a clinical decision-support or diagnostic tool.
 
 ## Explore the laboratory
