@@ -6,13 +6,13 @@
 
 An experimental English-language learning environment for medical education, linking dermatological mechanisms to the critical appraisal of clinical evidence.
 
-[Open the RC4 demonstration](https://theaibreakfastclub.github.io/dermatology-interactive-lab-public/)
+[Open RC5 Student Edition (supervised pilot candidate)](https://theaibreakfastclub.github.io/dermatology-interactive-lab-public/)
 
 [Explore Inside the Skin — Cinematic Experience](https://theaibreakfastclub.github.io/dermatology-interactive-lab-public/cinematic.html) · [Source](cinematic.html)
 
-Standalone conceptual introduction to the skin barrier, cellular signalling, gene regulation and clinical evidence. The original guided course is unchanged.
+Standalone conceptual introduction to the skin barrier, cellular signalling, gene regulation and clinical evidence. The original guided course is preserved, with student onboarding, optional local saving and a notebook export.
 
-> Development preview, not approved for student deployment. Scientific and pedagogical review is pending. Not a clinical decision-support or diagnostic tool.
+> RC5 supervised student pilot candidate. Instructor approval, scientific/pedagogical review and classroom browser testing remain required before distribution. Not a clinical decision-support, diagnostic or secure examination tool.
 
 ## Explore the laboratory
 
@@ -41,10 +41,18 @@ The aim is to distinguish experimental evidence, computational predictions and c
 
 ## Access and privacy
 
-Open the hosted demo in a modern browser, or download `index.html` and open it locally. No account, paid API or mandatory generative AI service is required. Do not enter real patient information. Current session progress is lost on refresh. Formative answers are included in browser code; this is not a secure examination platform.
+Open the hosted demo in a modern browser, or download `index.html` and open it locally. No account, paid API or mandatory generative AI service is required. Do not enter real patient information. Session progress is kept in memory by default. Students may explicitly opt into local storage of anonymous progress and notes, remove the stored copy, or export a local text notebook. No automatic upload. Formative answers are included in browser code; this is not a secure examination platform.
+
+## Instructor checklist before sharing
+
+- Provide the licensed original paper and the existing seminar handout.
+- Review question feedback, clinical terminology, limitations and source permissions.
+- Verify classroom browsers (mobile and desktop), save/resume, notebook export and reduced motion.
+- Confirm formative use only: the source exposes answers; completion is not a grade.
+- Instruct learners not to submit or store personal, patient or confidential information.
 
 ## Development status
 
-This repository contains the RC4 static demonstration only. Molecular WebGL, authentic bundled structures, Atlas integration and real RNA-seq prediction are not represented as validated capabilities of this public version. Future student release depends on scientific, pedagogical, rights and technical review.
+This repository contains the RC5 static student pilot candidate. The experimental molecular viewer is excluded from the standard interface; its research-preview route is not an access-control boundary. Molecular WebGL, authentic bundled structures, Atlas integration and real RNA-seq prediction are not represented as validated capabilities of this public version. Future student release depends on scientific, pedagogical, rights and technical review.
 
 The private development repository is managed separately. No institutional or trial-author endorsement is implied. Third-party sources retain their respective rights; no project-wide open-source license is granted.
