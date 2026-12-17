@@ -156,13 +156,18 @@ footer{padding:10px 2.6%;border:none;color:#a7abb2}
 @media(max-width:850px){#caption{max-width:96vw}}
 #appendages{pointer-events:none}
 #tabs button:before{content:attr(data-index) " "}
+#trail{flex-wrap:wrap;row-gap:5px}
+#atlasLink{margin-left:auto;border:1px solid #536a69;border-radius:22px;padding:8px 13px;color:#a6e5d9;text-decoration:none;background:#101d20;white-space:nowrap}
+#atlasLink:hover,#atlasLink:focus-visible{color:#0a1519;background:#a6e5d9}
+@media(max-width:600px){#trail{gap:6px;font-size:12px}#atlasLink{font-size:11px;padding:8px}}
 </style>
 <header>
 <button id="home"><svg width="26" height="28" viewBox="0 0 28 28" fill="none" stroke="#f1b18a" stroke-width="1.5"><path d="M1 9L14 2 27 9 14 16Z M1 14L14 21 27 14 M1 19L14 26 27 19"/></svg>Dermatology Lab</button>
 <button id="find"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="6"/><path d="M12 12L18 18"/></svg><span>Search the atlas</span><kbd>/</kbd></button>
 <div id="tools"><button id="explore">Explore</button><button id="inspect">Inspect</button><button id="more" aria-label="Help and credits">•••</button></div>
 </header>
-<div id="trail"><button id="start">Skin atlas</button> / <span id="place"></span></div>
+<div id="trail"><button id="start">Skin atlas</button> / <span id="place"></span>
+<a id="atlasLink" href="https://dermatology-skin-atlas-gm.guillaume31.chatgpt.site/" target="_blank" rel="noopener noreferrer" aria-label="Open on ChatGPT Sites in a new tab">Open on ChatGPT Sites ↗</a></div>
 <dialog id="browse" aria-label="Explore the atlas">
 <div class="line"><small>DERMATOLOGY INTERACTIVE LAB</small><button class="close" aria-label="Close">×</button></div>
 <h2>Explore the atlas</h2>
