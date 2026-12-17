@@ -6,7 +6,13 @@
 
 An experimental English-language learning environment for medical education, linking dermatological mechanisms to the critical appraisal of clinical evidence.
 
-[Open RC5 Student Edition (supervised pilot candidate)](https://theaibreakfastclub.github.io/dermatology-interactive-lab-public/)
+[Open the interactive Skin Atlas](https://theaibreakfastclub.github.io/dermatology-interactive-lab-public/)
+
+Explore the skin model, browse 192 OCT sections and search 74 HuBMAP entries. Choose **Guided journey** for nine activities through to trial appraisal. WebGL is optional thanks to a 2D fallback. Export notes before reloading. See **Help and credits** for data sources and licences. This educational prototype is not a clinical tool.
+
+## Previous student course
+
+[Open RC5 Student Edition (supervised pilot candidate)](https://theaibreakfastclub.github.io/dermatology-interactive-lab-public/student-rc5.html)
 
 [Explore Inside the Skin — Cinematic Experience](https://theaibreakfastclub.github.io/dermatology-interactive-lab-public/cinematic.html) · [Source](cinematic.html)
 
@@ -41,7 +47,7 @@ The aim is to distinguish experimental evidence, computational predictions and c
 
 ## Access and privacy
 
-Open the hosted demo in a modern browser, or download `index.html` and open it locally. No account, paid API or mandatory generative AI service is required. Do not enter real patient information. Session progress is kept in memory by default. Students may explicitly opt into local storage of anonymous progress and notes, remove the stored copy, or export a local text notebook. No automatic upload. Formative answers are included in browser code; this is not a secure examination platform.
+Open the RC5 link above in a modern browser, or download `student-rc5.html` and open it locally. No account, paid API or mandatory generative AI service is required. Do not enter real patient information. Session progress is kept in memory by default. Students may explicitly opt into local storage of anonymous progress and notes, remove the stored copy, or export a local text notebook. No automatic upload. Formative answers are included in browser code; this is not a secure examination platform.
 
 ## Instructor checklist before sharing
 
@@ -53,6 +59,6 @@ Open the hosted demo in a modern browser, or download `index.html` and open it l
 
 ## Development status
 
-This repository contains the RC5 static student pilot candidate. The experimental molecular viewer is excluded from the standard interface; its research-preview route is not an access-control boundary. Molecular WebGL, authentic bundled structures, Atlas integration and real RNA-seq prediction are not represented as validated capabilities of this public version. Future student release depends on scientific, pedagogical, rights and technical review.
+Alongside the new atlas, this repository contains the RC5 static student pilot candidate. The experimental molecular viewer is excluded from the standard interface; its research-preview route is not an access-control boundary. Molecular WebGL, authentic bundled structures, Atlas integration and real RNA-seq prediction are not represented as validated capabilities of this public version. Future student release depends on scientific, pedagogical, rights and technical review.
 
 The private development repository is managed separately. No institutional or trial-author endorsement is implied. Third-party sources retain their respective rights; no project-wide open-source license is granted.
