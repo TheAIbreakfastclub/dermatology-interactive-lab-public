@@ -4,9 +4,15 @@
 
 **Read the evidence. Question the claim.**
 
+[Start LCA practice](https://theaibreakfastclub.github.io/dermatology-interactive-lab-public/)
+
+French guided reading of JADE COMPARE with English source material, PICO, 15 questions and local timed practice. Formative prototype pending medical review. No official grade.
+
+## Free exploration
+
 An experimental English-language learning environment for medical education, linking dermatological mechanisms to the critical appraisal of clinical evidence.
 
-[Open the interactive Skin Atlas](https://theaibreakfastclub.github.io/dermatology-interactive-lab-public/)
+[Open the interactive Skin Atlas](https://theaibreakfastclub.github.io/dermatology-interactive-lab-public/atlas.html)
 
 Explore the skin model, browse 192 OCT sections and search 74 HuBMAP entries. Choose **Guided journey** for nine activities through to trial appraisal. WebGL is optional thanks to a 2D fallback. Export notes before reloading. See **Help and credits** for data sources and licences. This educational prototype is not a clinical tool.
 
